@@ -3,13 +3,13 @@
 - [Storm](https://github.com/Poseidon-I/HypixelSBInVanillaMC/wiki/Storm)
 - [Goldor](https://github.com/Poseidon-I/HypixelSBInVanillaMC/wiki/Goldor)
 - [Necron](https://github.com/Poseidon-I/HypixelSBInVanillaMC/wiki/Necron)
-- Ender Dragon
-- Superior Dragon
-- Voidgloom Seraph
-- Mutant Enderman
-- Atoned Horror
-- Sadan
-- Tarantula Broodfather
-- Chickzilla
-- meloG norI
-- Highly Infuriated Wither Skeleton
+- [Ender Dragon](https://github.com/Poseidon-I/HypixelSBInVanillaMC/wiki/Ender-Dragon)
+- [Superior Dragon](https://github.com/Poseidon-I/HypixelSBInVanillaMC/wiki/Superior-Dragon)
+- [Voidgloom Seraph](https://github.com/Poseidon-I/HypixelSBInVanillaMC/wiki/Voidgloom-Seraph)
+- [Mutant Enderman](https://github.com/Poseidon-I/HypixelSBInVanillaMC/wiki/Mutant-Enderman)
+- [Atoned Horror](https://github.com/Poseidon-I/HypixelSBInVanillaMC/wiki/Atoned-Horror)
+- [Sadan](https://github.com/Poseidon-I/HypixelSBInVanillaMC/wiki/Sadan)
+- [Tarantula Broodfather](https://github.com/Poseidon-I/HypixelSBInVanillaMC/wiki/Tarantula-Broodfather)
+- [Chickzilla](https://github.com/Poseidon-I/HypixelSBInVanillaMC/wiki/Chickzilla)
+- [meloG norI](https://github.com/Poseidon-I/HypixelSBInVanillaMC/wiki/meloG-norI)
+- [Highly Infuriated Wither Skeleton](https://github.com/Poseidon-I/HypixelSBInVanillaMC/wiki/Highly-Infuriated-Wither-Skeleton)
