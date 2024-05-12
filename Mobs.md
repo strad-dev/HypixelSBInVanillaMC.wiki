@@ -1,0 +1,14 @@
+### List of all custom Mobs
+- Maxor
+- Storm
+- Goldor
+- Necron
+- Dragon
+- Voidgloom Seraph
+- Mutant Enderman
+- Atoned Horror
+- Sadan
+- Tarantula Broodfather
+- Chickzilla
+- meloG norI
+- Highly Infuriated Wither Skeleton
