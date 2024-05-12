@@ -1,8 +1,8 @@
 ### List of all custom Mobs
-- Maxor
-- Storm
-- Goldor
-- Necron
+- [Maxor](https://github.com/Poseidon-I/HypixelSBInVanillaMC/wiki/Maxor)
+- [Storm](https://github.com/Poseidon-I/HypixelSBInVanillaMC/wiki/Storm)
+- [Goldor](https://github.com/Poseidon-I/HypixelSBInVanillaMC/wiki/Goldor)
+- [Necron](https://github.com/Poseidon-I/HypixelSBInVanillaMC/wiki/Necron)
 - Dragon
 - Voidgloom Seraph
 - Mutant Enderman
