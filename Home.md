@@ -2,6 +2,6 @@
 Will probably do much better than a Google Doc lol.
 
 ### Navigate to a subsection here:
-Mobs
+[Mobs](https://github.com/Poseidon-I/HypixelSBInVanillaMC/wiki/Mobs)
 
 Items
