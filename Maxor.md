@@ -7,8 +7,9 @@
 - Speed - 0.6
 - Damage - 12
 
-### Special Ability
-When hit, Maxor has a 10% chance to teleport to a random block in an 8-block radius.
+### Special Abilities
+- Wither Skulls fired by Maxor travel 3x as fast.
+- When hit, Maxor has a 10% chance to teleport to a random block in an 8-block radius.
 
 ### Loot
 - Nether Star - 1x (unaffected by Looting)
