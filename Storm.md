@@ -10,7 +10,8 @@
 ### Special Abilities
 - When spawned, Storm will summon lightning on every mob in a 64-block radius.
 - Storm will change the weather of the server to thundering while he is alive.
-- When hitting an enemy, Storm has a 50% chance to spawn lightning on the target.  
+- When hitting an enemy, Storm has a 50% chance to summon lightning on the target.  
+- When firing a Wither Skull, Storm has a 10% chance to summon lightning on every mob in a 64-block radius.
 
 ### Loot
 - Nether Star - 1x (unaffected by Looting)
