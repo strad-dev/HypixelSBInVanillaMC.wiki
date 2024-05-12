@@ -3,7 +3,8 @@
 - [Storm](https://github.com/Poseidon-I/HypixelSBInVanillaMC/wiki/Storm)
 - [Goldor](https://github.com/Poseidon-I/HypixelSBInVanillaMC/wiki/Goldor)
 - [Necron](https://github.com/Poseidon-I/HypixelSBInVanillaMC/wiki/Necron)
-- Dragon
+- Ender Dragon
+- Superior Dragon
 - Voidgloom Seraph
 - Mutant Enderman
 - Atoned Horror
