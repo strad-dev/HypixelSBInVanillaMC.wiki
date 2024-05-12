@@ -10,7 +10,7 @@ When spawning an Ender Dragon, there is a 4% chance for it to be a Superior Drag
 - Regularly summons lightning on all mobs in a 64-block radius.
 
 ### Loot
-- Judgement Core - 1x (unaffected by Looting)
+- Remnant of the Superior Dragon - 1x (unaffected by Looting)
 
 ### History
 - 1.0.0 - Released
