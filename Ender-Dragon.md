@@ -1,5 +1,5 @@
 ### Spawning
-When spawning an Ender Dragon, there is a 4% chance for it to be a Superior Dragon.  Otherwise, one of the following variants is randomly picked:
+When a Superior Dragon fails to spawn when summoning an Ender Dragon, one of the following variants is randomly picked:
 - Unstable Dragon
 - Strong Dragon
 - Holy Dragon
