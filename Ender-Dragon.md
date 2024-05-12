@@ -49,7 +49,7 @@ When a Superior Dragon fails to spawn when summoning an Ender Dragon, one of the
 - Speed - 0.7
 
 ### Loot
-- Judgement Core - 2%
+- Remnant of the Superior Dragon - 2%
 
 ### History
 - 1.0.0 - Released
