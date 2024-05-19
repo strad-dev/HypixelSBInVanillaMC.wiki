@@ -1,5 +1,5 @@
 ### Spawning
-When a Superior Dragon fails to spawn when summoning an Ender Dragon, one of the following variants is randomly picked:
+When a [Superior Dragon](https://github.com/Poseidon-I/HypixelSBInVanillaMC/wiki/Superior-Dragon) fails to spawn when summoning an Ender Dragon, one of the following variants is randomly picked:
 - Unstable Dragon
 - Strong Dragon
 - Holy Dragon
@@ -7,8 +7,6 @@ When a Superior Dragon fails to spawn when summoning an Ender Dragon, one of the
 - Young Dragon
 - Old Dragon
 - Wise Dragon
-
-If you are looking for Superior Dragon info, check [this](https://github.com/Poseidon-I/HypixelSBInVanillaMC/wiki/Superior-Dragon) page out instead.
 
 ### Stats & Special Abilities
 **Unstable Dragon**
