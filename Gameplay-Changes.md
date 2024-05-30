@@ -18,4 +18,4 @@
 - A maximum of 2500 Intelligence can be held at a time.
 
 ### Misc Changes
-- Firing a Terminator will remove all Arrows (of any time) from your inventory.
+- Firing a Terminator will remove all Arrows (of any type) from your inventory.
