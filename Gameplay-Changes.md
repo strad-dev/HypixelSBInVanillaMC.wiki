@@ -1,8 +1,9 @@
 ### Damage & Health
 - Item lore in custom items act as if the server was in 1.8, meaning a weapon with +9 Base Damage actually does 10 damage.
-- Sharpness damage bonus will not show up in item lore.  Might fix later.
 - Saturation does not grant bonus healing speed.  All healing is capped at 80 ticks per half-heart of healing.
-- Sweeping edge is completely disabled.
+- Sweeping Edge is completely disabled.
+- All mobs drop double EXP to compensate for no Sweeping Edge.
+- All bosses drop 10x EXP.
 
 ### Armor
 - Each point in the normal armor bar reduces damage taken by 3.75%.  Effective against MELEE, RANGED, PLAYER_MAGIC, ENVIRONMENTAL, and IFRAME_ENVIRONMENTAL damage.
