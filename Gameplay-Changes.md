@@ -8,8 +8,8 @@
 ### Armor
 - Each point in the normal armor bar reduces damage taken by 3.75%.  Effective against MELEE, RANGED, PLAYER_MAGIC, ENVIRONMENTAL, and IFRAME_ENVIRONMENTAL damage.
 - Each point in Armor Toughness **above 8** reduces damage taken by 10%.  Effective against all damage.
-- Each level of Protection reduces damage taken by 3.125%.  Effective against all damage.
-- Each level of Feather Falling reduces fall damage taken by 12.5%.
+- Each level of Protection reduces damage taken by 3%.  Effective against all damage.
+- Each level of Feather Falling reduces fall damage taken by 10%.
 - Each level of Resistance reduces damage taken by 20%.  Effective against all damage.
 - Shields act like 1.8 sword blocking: Blocking with a shield reduces damage taken by 50%.  Effective against MELEE, RANGED, and PLAYER_MAGIC damage.
 
