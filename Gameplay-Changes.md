@@ -20,3 +20,4 @@
 
 ### Misc Changes
 - Firing a Terminator will remove all Arrows (of any type) from your inventory.
+- God Apples are craftable.
