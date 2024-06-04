@@ -11,7 +11,8 @@
 - Each level of Protection reduces damage taken by 3%.  Effective against all damage.
 - Each level of Feather Falling reduces fall damage taken by 10%.
 - Each level of Resistance reduces damage taken by 20%.  Effective against all damage.
-- Shields act like 1.8 sword blocking: Blocking with a shield reduces damage taken by 50%.  Effective against MELEE, RANGED, and PLAYER_MAGIC damage.
+- Shields act like 1.8 sword blocking: Blocking with a shield reduces damage taken by 50%.  Effective against MELEE, RANGED, and PLAYER_MAGIC damage, in addition to preventing status effects from being inflicted on the player.
+- All damage reductions are multiplicative with each other.
 
 ### Intelligence
 - Players naturally regain 1 Intelligence every 40 ticks.
