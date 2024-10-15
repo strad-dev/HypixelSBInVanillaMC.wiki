@@ -1,8 +1,8 @@
 ### Damage & Health
 - Item lore in custom items act as if the server was in 1.8, meaning a weapon with +9 Base Damage actually does 10 damage.
-- Saturation does not grant bonus healing speed.  All healing is capped at 80 ticks per half-heart of healing.
-- Sweeping Edge is completely disabled.
-- All mobs drop double EXP to compensate for no Sweeping Edge.
+- Saturation does not grant bonus healing speed.  All natural healing is capped at 80 ticks per half-heart of healing.
+- Sweeping Edge will not proc without the enchantment present.
+- All mobs drop double EXP.
 - All bosses drop 10x EXP.
 
 ### Armor
@@ -15,7 +15,7 @@
 - All damage reductions are multiplicative with each other.
 
 ### Intelligence
-- Players naturally regain 1 Intelligence every 40 ticks.
+- Players naturally regain 1 Intelligence every 100 ticks.
 - Players gain 1 Intelligence every time they hit a boss or hostile mob.
 - A maximum of 2500 Intelligence can be held at a time.
 
